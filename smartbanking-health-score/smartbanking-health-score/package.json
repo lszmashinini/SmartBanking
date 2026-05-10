@@ -1,0 +1,14 @@
+{
+  "name": "smartbanking-health-score",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm --workspace @smartbank/api run dev",
+    "dev:web": "npm --workspace @smartbank/web run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.4.5"
+  }
+}
